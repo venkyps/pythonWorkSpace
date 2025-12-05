@@ -1,0 +1,3 @@
+Hello!
+This is a sample file created using Python.
+You can read this file using read_file.py.
